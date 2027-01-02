@@ -1,6 +1,6 @@
 function Navbar(){
     return (
-        <header className="m-4 p-2 border-2 border-amber-600 flex justify-between bg-gradient-to-r from-amber-50 via-purple-50 to-sky-50">
+        <header className="m-4 p-2 border-2 border-amber-600 flex justify-between bg-linear-to-r from-amber-50 via-purple-50 to-sky-50">
             
             <h1 className="font-serif text-xl"> StudentHub </h1>
 
